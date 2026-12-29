@@ -1,0 +1,8 @@
+name: llmhub
+kind: model-provider
+version: "1.0.0"
+author: wans10
+description: "LLM Hub Chat Completions with per-key chat model discovery."
+requires_hermes: ">=1.1.0"
+requires_env:
+  - LLMHUB_API_KEY
